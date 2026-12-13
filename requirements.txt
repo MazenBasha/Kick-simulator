@@ -1,0 +1,8 @@
+# CPU-only PyTorch: the default Linux wheel bundles CUDA (~2.5 GB), too big for Streamlit Cloud.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy
+gymnasium
+stable-baselines3
+torch
+matplotlib
+streamlit==1.50.0
